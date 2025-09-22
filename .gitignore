@@ -13,3 +13,6 @@ simple_cnn_model.pth
 .idea
 venv
 __pycache__
+*.png
+project
+tools/test_50ms_5000

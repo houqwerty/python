@@ -4,9 +4,16 @@ import matplotlib
 import torchvision
 # 检查是否有可用的 GPU
 device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
-print(torchvision.__version__)
-print(albumentations.__version__)
-print(torch.__version__)
+
+# 检查 PyTorch 是否支持 CUDA
+if torch.cuda.is_available():
+    print(f"CUDA Version: {torch.version.cuda}")
+else:
+    print("CUDA is not available.")
+
+print("torch_version:", torch.__version__)
+print("torchvision_version", torchvision.__version__)
+
 # 打印当前设备
 print(f'当前设备: {device}')
 
