@@ -14,6 +14,7 @@ simple_cnn_model.pth
 venv
 __pycache__
 *.png
+*.jpg
 project
 tools/test_50ms_5000
 *.hdf5
